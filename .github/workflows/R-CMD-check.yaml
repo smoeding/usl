@@ -74,9 +74,11 @@ jobs:
       - uses: r-lib/actions/setup-tinytex@v2
 
       - name: Install additional LaTeX packages
+        env:
+          TEXLIVE_PREFER_OWN: "1"
         run: |
            tlmgr update --self
-           tlmgr -v --prefetch 0 install babel-english bera bookmark cleveref footmisc fourier hypcap koma-script ly1 microtype nowidow nth oberdiek units utopia
+           tlmgr install babel-english bera bookmark cleveref footmisc fourier hypcap koma-script ly1 microtype nowidow nth oberdiek units utopia
            tlmgr list --only-installed
 
       - uses: r-lib/actions/check-r-package@v2
