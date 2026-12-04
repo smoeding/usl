@@ -11,7 +11,7 @@ Details are presented in the book *Guerrilla Capacity Planning* ([doi:10.1007/97
 
 ## Example
 
-Here is an example for the scalability analysis of a Sun SPARCcenter 2000 in the SPEC SDM 91 benchmark. The data used is available for download from the [SPEC website](http://www.spec.org/osg/sdm91/results/results.html) and also included as a demo dataset.
+Here is an example for the scalability analysis of a Sun SPARCcenter 2000 in the SPEC SDM 91 benchmark. The data used is available for download from the [SPEC website](https://www.spec.org/osg/sdm91/results/results.html) and also included as a demo dataset.
 
 ```R
 library(usl)

@@ -21,7 +21,7 @@
 #'   Approach to Planning for Highly Scalable Applications and Services.
 #'   Springer, Heidelberg, Germany, 1st edition, 2007.
 #'   Original dataset from
-#'   \url{http://www.spec.org/osg/sdm91/results/results.html}
+#'   \url{https://www.spec.org/osg/sdm91/results/results.html}
 NULL
 
 

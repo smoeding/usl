@@ -406,7 +406,7 @@ for 128 processors.
 
 In this section we will perform an analysis of a SPEC benchmark. A
 SPARCcenter~2000 with 16 CPUs was used in October 1994 for the SDM91
-benchmark\footnote{\url{http://www.spec.org/osg/sdm91/results/results.html}}.
+benchmark\footnote{\url{https://www.spec.org/osg/sdm91/results/results.html}}.
 The benchmark simulates a number of users working on a UNIX server (editing
 files, compiling \dots) and measures the number of script executions per
 hour.
