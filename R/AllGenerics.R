@@ -1,4 +1,4 @@
-# Copyright (c) 2013-2020 Stefan Moeding
+# Copyright (c) 2013-2026 Stefan Moeding
 # All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without
@@ -22,13 +22,6 @@
 # OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
 # SUCH DAMAGE.
 
-
-setGeneric("plot", function(x, y, ...) standardGeneric("plot"))
-setGeneric("print", function(x, ...) standardGeneric("print"))
-setGeneric("predict", function(object, ...) standardGeneric("predict"))
-setGeneric("summary", function(object, ...) standardGeneric("summary"))
-setGeneric("confint", function(object, parm, level) standardGeneric("confint"))
-setGeneric("sigma", function(object, ...) standardGeneric("sigma"))
 
 #
 # USL specific methods
