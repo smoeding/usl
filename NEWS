@@ -1,3 +1,8 @@
+CHANGES in `usl' VERSION 3.1.0 (2026-12-07)
+
+* No functional changes; prepare code for deprecatons coming with R 4.7.0.
+
+
 CHANGES in `usl' VERSION 3.0.4 (2025-08-18)
 
 * No functional changes; only package anchors for \link{} targets were added.
