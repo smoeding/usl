@@ -1,0 +1,61 @@
+
+R version 4.6.2 (2026-10-29) -- "Diversified Portfolio"
+Copyright (C) 2026 The R Foundation for Statistical Computing
+Platform: aarch64-apple-darwin23
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+> # print.R --- Test function print
+> 
+> library(usl)
+> 
+> dfr <- data.frame(load=c(1, 2, 4, 6, 8, 10), 
++                   tput=c(1, 2, 4, 6, 8, 10))
+> 
+> u <- usl(tput ~ load, dfr)
+> 
+> options(digits=3)
+> 
+> print(u)
+
+Call:
+usl(formula = tput ~ load, data = dfr)
+
+Efficiency:
+   Min     1Q Median     3Q    Max 
+     1      1      1      1      1 
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+7.01e-11 1.75e-10 3.50e-10 5.25e-10 7.01e-10 
+
+Coefficients:
+       Estimate  Std. Error   t value  Pr(>|t|)     
+alpha  0.00e+00    1.05e-10  0.00e+00         1     
+beta   0.00e+00    7.85e-12  0.00e+00         1     
+gamma  1.00e+00    2.82e-10  3.54e+09    <2e-16  ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 6.01e-10 on 3 degrees of freedom
+
+Scalability bounds:
+limit: tput Inf (Amdahl asymptote)
+peak:  none (beta=0)
+opt:   tput NaN at load Inf 
+
+> 
+> 
+> proc.time()
+   user  system elapsed 
+  0.055   0.011   0.065 
