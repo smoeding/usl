@@ -31,6 +31,7 @@ Neil J. Gunther. Guerrilla Capacity Planning: A Tactical
 
 Authors:
 \itemize{
+  \item Stefan Moeding \email{stm@moeding.net}
   \item Neil J. Gunther
 }
 
