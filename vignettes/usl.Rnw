@@ -201,7 +201,7 @@ function calls and their arguments.
 \subsection{Case Study: Hardware Scalability}
 
 The \usl{} package contains a demo dataset with benchmark measurements from a
-ray tracer software\footnote{\url{http://sourceforge.net/projects/brlcad/}}.
+ray tracer software\footnote{\url{https://sourceforge.net/projects/brlcad/}}.
 The data was gathered on an SGI~Origin~2000 with 64 R12000 processors running
 at 300~MHz.
 
